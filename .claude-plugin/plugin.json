@@ -1,0 +1,10 @@
+{
+  "name": "ai-agent-toolkit",
+  "description": "Six skills for AI agents: date and time, critique, outside reviews, farming out small jobs, conversation export, and Gemini Notebook research prompts.",
+  "author": {
+    "name": "berzerk0",
+    "url": "https://github.com/berzerk0"
+  },
+  "repository": "https://github.com/berzerk0/ai-agent-toolkit",
+  "license": "MIT"
+}
